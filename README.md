@@ -15,3 +15,6 @@ Running commands like ls, pwd, date
 Show PID of commands  
 Command history
 📌 You will literally learn how terminals work.  
+# How to run?
+1. Compile the myshell.c file.
+2. Run the executable file that gets created.
