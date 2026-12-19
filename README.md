@@ -1,5 +1,5 @@
 # Operating_System
-Build a Linux Shell in C Supports:  Running commands like ls, pwd, date  Show PID of commands  Command history (optional)  
+Building a Linux Shell in C Supports:  Running commands like ls, pwd, date  Shows PID of commands  Command history  
 1️⃣ Operating Systems  
 🎯 Goal → Understand how OS runs programs.  
 📌 Concepts You’ll Learn  
@@ -13,5 +13,5 @@ Build a inux Shell in C
 Supports:  
 Running commands like ls, pwd, date  
 Show PID of commands  
-Command history (optional)  
+Command history
 📌 You will literally learn how terminals work.  
